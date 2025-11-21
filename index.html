@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -11,18 +11,20 @@
     <link rel="stylesheet" href="css/layout.css" />
     <link rel="stylesheet" href="css/burger.css" />
     <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/darkmode.css">
     <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
+    <link rel="icon" href="img/fav.svg" />
+    <title>MYSTISK BAMSEVIRUS</title>
   </head>
-  <body id="frontpage">
+  <body class ="light" class="dark" id="frontpage">
     <header>
       <nav>
         <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
+          <a href="index.html">BREAKING NEWS</a>
         </div>
         <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
+          <li><a class="menuItem" href="instruction.html">Symptomer</a></li>
+          <li><a class="menuItem" href="register.html">Er din bamse inficeret af virussen?</a></li>
         </ul>
         <button class="burger">
           <span class="line"></span>
@@ -33,56 +35,168 @@
     </header>
     <section id="main-disclamer">
       <div id="main-disclamer-content">
-        <img src="warning" alt="ICON" />
+        <img  class="forside" src="img/fav.svg" alt="" />
         <div>
-          <h1>OVERSKRIFT</h1>
-          <p class="sub">Underrubrik</p>
+          <h1> <strong>NATIONAL ADVARSEL:</strong> Hugbear-Bamser undersøges for sabotage</h1>
+          <p class="sub">Hundredvis af tilfælde rapporteret. En mystisk virus rammer Hugbear-legetøj over hele landet og får bamser til at ændre stemme og opførsel – politiet mistænker manipulation.</p>
         </div>
       </div>
     </section>
     <main>
       <section id="daily">
         <article class="daily_card">
-          <img src="" alt="teaser_img" />
+          <img src="img/symp.webp" alt="teaser_img" />
           <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat magnam ducimus ea, sed minima asperiores.</p>
-            <a href="" class="cta_btn">Se mere</a>
+            <h2>Symptomer</h2>
+            <p>Er du i tvivl om din bamse er inficeret af virussen. Tjek om den har følgende symptomer</p>
+            <a href="instruction.html" class="cta_btn">Se mere</a>
           </div>
         </article>
         <article class="daily_card">
-          <img src="" alt="teaser_img" />
+          <img src="img/warning.webp" alt="teaser_img" />
           <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat magnam ducimus ea, sed minima asperiores.</p>
+            <h2>Indberet din bamse</h2>
+            <p>Er din bamse inficeret af virussen, indberet det her!</p>
             <a href="" class="cta_btn">Se mere</a>
           </div>
         </article>
       </section>
       <section id="breaking">
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Mistanke om sabotage: Hugbear-virus kan være målrettet angreb</h3>
+          <p>Forældre melder om truende bamser og metalliske stemmer. Eksperter frygter, at nogen har omprogrammeret Hugbear til at udspionere.</p>
+          <img src="img/sabotage.webp" alt="news_img" />
+          <button class="cta_btn" popovertarget="news_popover1">Læs mere</button>
+          <div id="news_popover1" popover>
+            <button class="cta_btn" popovertarget="news_popover1">Luk</button>
+            <h4>HugBear virus kan være målrettet angreb</h4>
+            <img src="img/sabotage.webp" alt="" />
+            
+            <h3>En anonym kilde hævder, at den mystiske virus i Hugbears bamser ikke er en fejl, men en bevidst handling. Politiet bekræfter nu, at en efterforskning er i gang.</h3>
+
+            <h5>Fra børneværelse til bevismateriale</h5>
+            <p>
+              Efter hundredvis af rapporter om Hugbear-bamser med røde øjne, metallisk stemme og uforudsigelig adfærd tegner der sig et billede af noget langt større end en teknisk fejl. Flere bamser er blevet beslaglagt af politiet, der nu
+              undersøger mulig digital sabotage. “Det ligner et koordineret angreb,” siger en anonym kilde tæt på efterforskningen. “Viruskoden er avanceret og delvist skjult på en måde, vi normalt kun ser i professionelle hackerangreb.”
+            </p>
+
+            <h5>Projekt RedEye</h5>
+
+            <p>
+              Et lækket dokument kaldet Projekt RedEye peger på, at tidligere udviklere med forbindelse til Hugbear kan stå bag. Dokumentet beskriver et eksperiment, hvor bamser skulle kunne “spejle menneskelig vrede” som del af adfærdsanalyse — et
+              projekt, der ifølge kilden blev lukket for over et år siden. Nu tyder noget dog på, at den oprindelige kode er blevet genaktiveret — og har udviklet et eget liv. Flere eksperter advarer om, at virussen muligvis reagerer på stemmer.
+              Forældre fortæller, at bamserne bliver mere “aktive” eller direkte aggressive, når de hører børn græde. “Hvis det er sandt, så er det manipulation forklædt som legetøj,” siger techanalytiker Lene Vestergaard.
+            </p>
+
+            <h5>Myndighederne reagerer, mens forbrugerne frygter det værste</h5>
+
+            <p>
+              Rigspolitiet bekræfter, at Nationalt Cybercenter er inddraget, men vil ikke kommentere detaljer. “Vi efterforsker flere mulige spor, herunder sabotage,” oplyser presseafdelingen. Imens vokser uroen blandt forældre og forbrugere. På
+              sociale medier sammenlignes fænomenet med science fiction – men for mange føles det alt for virkeligt. Som en bruger skriver: “Vi troede, vi købte en bamse, der kunne trøste vores børn. Nu føles det, som om nogen bruger den til at kigge
+              tilbage på os.”
+            </p>
+          </div>
         </article>
+
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Bamserne vender sig mod os” - Nu sætter direktøren ord på situationen</h3>
+          <p>Hugbear-bamser får røde øjne, mærkelige lyde og nattelig adfærd. Direktøren er i chok — eksperter frygter en digital virus.</p>
+          <img src="img/man.webp" alt="news_img" />
+          <button class="cta_btn" popovertarget="news_popover2">Læs mere</button>
+          <div id="news_popover2" popover>
+            <button class="cta_btn" popovertarget="news_popover2">Luk</button>
+            <h4>Hugbear-direktøren i chok efter mystisk virus</h4>
+            <img src="img/man.webp" alt="" />
+
+            <h3>De elskede krammebamser får pludselig røde øjne og mærkelig adfærd. Direktøren bag Hugbear står frem: “Jeg aner ikke, hvad der sker.”</h3>
+
+            <h5>Røde øjne og mærkelige lyde</h5>
+            <p>
+              I løbet af de seneste døgn har flere kunder delt videoer af deres Hugbear-bamser, som pludselig får glødende røde øjne og begynder at udsende små metalliske lyde — næsten som om de forsøger at forme ord. Nogle klip viser bamser, der
+              drejer hovedet mod lydkilder, mens andre synes at registrere bevægelse, selv når deres sensorer burde være inaktive. Enkelte forældre fortæller også om langt mere urovækkende episoder: Bamser, der tilsyneladende bevæger sig om natten,
+              skifter placering i børneværelset eller samler sig i små klynger foran døre. En mor beskriver, at hun fandt tre bamser stående på række foran hendes datters rum — selvom kun én af dem burde have haft batterier i.
+            </p>
+
+            <h5>Direktøren: “Vi har aldrig set noget lignende”</h5>
+            <p>
+              Hugbears direktør, Martin Falk, trådte i formiddag frem i et kort, improviseret interview foran virksomhedens hovedkontor. Han virkede tydeligt rystet og erkendte åbent, at virksomheden står uden forklaring. “Det er som om bamserne har
+              fået en form for digital infektion,” sagde han. “Vi undersøger sagen, men lige nu kan vi ikke garantere, at de er sikre. Det er første gang, vi oplever noget i denne skala.” Falk fortæller, at teknikerne arbejder døgnet rundt for at
+              kortlægge, om en opdatering, en fejl eller en ekstern manipulation kan stå bag. Indtil videre har Hugbear dog hverken tilbagekaldt bamserne eller udstedt advarsler til forbrugerne — et valg, der allerede vækker kritik på sociale medier,
+              hvor mange efterlyser hurtig handling.
+            </p>
+
+            <h5>Eksperter taler om bamsevirus</h5>
+            Flere teknologieksperter peger på, at der kan være tale om en form for ondsindet softwarefejl, der har bredt sig gennem bamsernes interaktive stemmemoduler. Virussen ser ikke blot ud til at påvirke lyd- og bevægelsessystemerne, men også
+            bamsernes interne beslutningsalgoritmer — som om de gradvist bliver mere “bevidste”. Nogle rapporter tyder endda på, at bamserne kan reagere negativt, hvis man forsøger at slukke dem eller fjerne deres batterier. En tekniker fortæller
+            anonymt, at han oplevede en testbamse udsende en lang, dyb tone, da han forsøgte at afbryde strømmen, hvorefter den selv genstartede. Eksperterne advarer nu om, at hvis virussen fortsætter med at sprede sig, kan det betyde, at tusindvis
+            af bamser allerede er kompromitteret — uden at deres ejere ved det.
+          </div>
         </article>
+
         <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
+          <h3>Sådan genkender du en inficeret bamse</h3>
+          <p>Eksperterne advarer mod mystisk "bamsevirus"</p>
+          <img src="img/forskel.webp" alt="news_img" />
+          <button class="cta_btn" popovertarget="news_popover3">Læs mere</button>
+          <div id="news_popover3" popover>
+            <button class="cta_btn" popovertarget="news_popover3">Luk</button>
+            <h4>Er du i tvivl om din bamse er inficeret af virussen?</h4>
+            <img src="img/forskel.webp" alt="" />
+
+            <p>
+              Efter de seneste dages foruroligende meldinger om Hugbear-bamser med mærkelig adfærd, advarer teknologieksperter nu om en mulig digital infektion – kaldet “bamsevirus”. Fænomenet ser ud til at sprede sig via bamsens indbyggede
+              stemmemodul og kan påvirke både bevægelse, lys og lyd. Ifølge Hugbears direktør, Martin Falk, arbejder virksomheden stadig på at finde årsagen: “Vi ved ikke præcis, hvad der sker, men alt tyder på, at en form for softwareinfektion har
+              ændret bamsens adfærd. Indtil vi ved mere, bør alle være forsigtige.”
+            </p>
+
+            <h3>Tegn på at din bamse kan være inficeret</h3>
+
+            <h5>Røde eller glødende øjne</h5>
+            <p>Det mest iøjnefaldende tegn. Øjnene kan lyse rødt, ofte i mørke eller efter at bamsen er slukket. Nogle forældre fortæller, at øjnene begynder at blinke, når nogen nærmer sig bamsen.
+
+              <h5>Rød snude</h5>
+              <p>Flere tilfælde viser, at snuden bliver varm og glødende, næsten som om bamsen “trækker vejret”. Eksperter mistænker, at det skyldes overophedning i kredsløbene forårsaget af virussen.</p>
+
+              <h5>Mærkelige lyde</h5>
+              <p>Inficerede bamser udsender små metalliske klik, summen eller forvrængede stemmer. Nogle har rapporteret, at bamsen gentager ord, som børn tidligere har sagt til den – selv når mikrofonen burde være deaktiveret.</p>
+
+              <h5>Uforklarlige bevægelser</h5>
+              <p>Flere ejere har bemærket, at bamserne bevæger sig svagt, fx drejer hovedet eller flytter sig om natten. I visse tilfælde er de fundet siddende tæt på børneværelsets dør om morgenen.</p>
+
+              <h5>Gruppering</h5>
+              <p>Et mere sjældent, men alvorligt tegn er, når flere bamser samles i klynger. Nogle beskriver, at de “vender sig mod” døre eller vinduer – som om de reagerer på noget udenfor.</p>
+
+              <h5>Modstand mod slukning</h5>
+              <p>Flere rapporterer, at bamsen tænder igen kort tid efter, man forsøger at slukke den. Selv uden batterier kan enkelte modeller udvise kortvarig aktivitet – muligvis via reststrøm eller ukendt datafeedback.</p>
+
+              <h5>Eksperternes råd</h5>
+              <ul>
+  <li>Afbryd straks strøm og Wi-Fi-forbindelse, hvis du bemærker nogen af tegnene.</li>
+  <li>Undgå fysisk kontakt, hvis bamsen bevæger sig eller udsender varme.</li>
+  <li>Opbevar bamsen i et lukket rum, og vent på officiel vejledning fra Hugbear.</li>
+</ul>
+
+                  <p>IT-sikkerhedsekspert Lene Østgaard udtaler
+                    “Vi har aldrig set noget lignende. Alt tyder på, at virussen får bamserne til at udvikle en form for selvstændig adfærd. Indtil videre må vi betragte dem som ustabile enheder.”</p>
+              <h5>Mistænker du din bamse er inficeret? </h5>
+              <p>Hvis du er den smule i tvivl, indberet din bamse her på siden, så vender HugBear tilbage hurtigst muligt</p>
+
+            </p>
+          </div>
         </article>
       </section>
     </main>
 
     <footer>
-      <nav class="some">
+<div class="theme-switch-wrapper">
+  <label class="theme-switch">
+    <input type="checkbox" id="toggle-darkmode">
+    <span class="slider"></span>
+  </label>
+  <span class="theme-label">Dark mode</span>
+</div>
+
+      <!-- <nav class="some">
         <ul>
           <li><a href="">link</a></li>
           <li><a href="">link</a></li>
@@ -105,9 +219,10 @@
           <li><a href="">link</a></li>
           <li><a href="">link</a></li>
         </ul>
-      </nav>
+      </nav> -->
     </footer>
     <script src="js/burger.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/darkmode.js"></script>
   </body>
 </html>

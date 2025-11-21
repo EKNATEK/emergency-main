@@ -1,34 +1,88 @@
 :root {
   /* Colours */
-  --color-bg: #fceb94; /* page background /*
+  --color-bg: #ebf5ff; /* page background /*
 
   /* Header */
-  --color-head-bg: #ff4b00;
+  --color-head-bg: #dc2626;
 
   /* Logotype */
-  --color-logotype-bg: #000000;
-  --color-text-logotype: #fffae2;
+  --color-logotype-bg: #1c3d5a;
+  --color-text-logotype: #ffffff;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #6f90eb;
+  --color-menu-bg: #97c0e6;
   /* Links */
-  --color-link-bg: #fffae2;
-  --color-link-hover: #fff; /* used */
-  --color-link-active: #99958f; /* used */
-  --border-radius-links: 1px;
+  --color-link-bg: #97c0e6;
+  --color-link-hover-border: #e50a0a; /* used */
+  --color-link-active: #09daf1; /* used */
+  --border-radius-links: 10px;
+
+  nav .menu a.menuItem {
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+  }
+
+  nav .menu a.menuItem::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-link-hover-border); /* RETTET HER */
+    transition: width 0.3s ease;
+  }
+
+  nav .menu a.menuItem:hover {
+    color: var(--color-link-hover-border); /* RETTET HER - brug variabel i stedet */
+  }
+
+  nav .menu a.menuItem:hover::after {
+    width: 100%;
+  }
+
+  #logotype-wrapper.logo a {
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+  }
+
+  #logotype-wrapper.logo a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #dc2626;
+    transition: width 0.3s ease;
+  }
+
+  #logotype-wrapper.logo a:hover {
+    color: var(--color-link-hover);
+  }
+
+  #logotype-wrapper.logo a:hover::after {
+    width: 100%;
+  }
 
   /* Headlines og rubrik */
   --font-h1-size: 1rem;
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #000000;
-  --color-headline-text-page: #fffae2;
+  --color-headline-bg: #1c3d5a;
+  --color-headline-text-page: white;
 
   /* Tekst */
-  --color-text: #000000;
-  --color-text-inverted: #fffae2;
+  --color-text: white;
+  --color-text-inverted: white;
 
   /*  Marginer */
   --margin-head-bottom: 5px;
@@ -38,15 +92,15 @@
 
   /* Cards */
   --color-card-bg: #ffffff;
-  --color-cta-card-bg: #ff4b00;
+  --color-cta-card-bg: #97c0e6;
   /* news-cards */
-  --color-news-bg: #fffae2;
-  --color-news-bg-inverted: #dbe2f5;
-  --color-cta-newscard-bg: #ffa680;
-  --color-cta-newscard-bg-inverted: #6f90eb;
+  --color-news-bg: #ffffff;
+  --color-news-bg-inverted: #ffffff;
+  --color-cta-newscard-bg: #97c0e6;
+  --color-cta-newscard-bg-inverted: #97c0e6;
 
   /* Fonts */
-  --font-family-sans: ui-sans-serif;
+  --font-family-sans: Roboto-Regular;
   /* --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -64,6 +118,6 @@
 
   /* Infographics */
   --color-info-bg: #ffffff;
-  --color-infobox-1-bg: #fceb94;
-  --color-infobox-2-bg: #def5db;
+  --color-infobox-1-bg: #b0e7ff;
+  --color-infobox-2-bg: #d4e8ff;
 }

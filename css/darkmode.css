@@ -1,0 +1,114 @@
+body.dark {
+  --color-bg: #0f172a; /* den mÃ¸rke page-baggrund du vil have */
+  --color-head-bg: #b91c1c;
+  --color-logotype-bg: #0b2538;
+  --color-text-logotype: #ffffff;
+
+  --color-menu-bg: #1e3a5f;
+  --color-link-bg: #1e3a5f;
+  --color-link-hover-border: #f87171;
+  --color-link-active: #38e5f8;
+
+  --color-headline-bg: #0b2538;
+  --color-headline-text-page: #ffffff;
+
+  --color-text: #e5e7eb;
+  --color-text-inverted: #0f172a;
+
+  --color-card-bg: #1e293b;
+  --color-cta-card-bg: #1e3a5f;
+
+  --color-news-bg: #1e293b;
+  --color-news-bg-inverted: #0f172a;
+  --color-cta-newscard-bg: #1e3a5f;
+
+  --color-info-bg: #1e293b;
+  --color-infobox-1-bg: #164e63;
+  --color-infobox-2-bg: #1e3a5f;
+  /* ⭐️ Tilføj disse */
+  --color-form-bg: #1e293b; /* Mørk form baggrund */
+  --color-form-text: #ffffff; /* Lys tekst */
+  --color-form-border: #334155;
+
+  --color-output-bg: #1e293b;
+  --color-output-text: #ffffff;
+  --color-output-border: #334155;
+}
+
+/* Wrapper */
+.theme-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+  cursor: pointer;
+}
+
+/* Skjuler selve input */
+.theme-switch input {
+  display: none;
+}
+
+/* Baggrund */
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #d1d5db;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+/* Den lille cirkel */
+.slider:before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 2px;
+  top: 2px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* NÃ¥r dark mode er aktiv */
+body.dark .slider {
+  background: #4ade80; /* grÃ¸n som 'aktiv' farve */
+}
+
+body.dark .slider:before {
+  transform: translateX(24px);
+}
+
+.theme-switch-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-family-sans);
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+/* I dark mode skal teksten ogsÃ¥ vÃ¦re lys */
+body.dark .theme-label {
+  color: #f8fafc;
+}
+
+#signup-form {
+  background: var(--color-form-bg, #ffffff);
+  color: var(--color-form-text, #000000);
+  border: 1px solid var(--color-form-border, #cccccc);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.output {
+  background: var(--color-output-bg, #ffffff);
+  color: var(--color-output-text, #000000);
+  border: 1px solid var(--color-output-border, #cccccc);
+  padding: 15px;
+  border-radius: 6px;
+}

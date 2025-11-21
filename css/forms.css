@@ -6,6 +6,7 @@
 #form-summary {
   background-color: var(--info-background-color);
   padding: 0;
+  grid-column: 1/ -1;
 }
 #form-summary h2 {
   line-height: 3rem;
@@ -31,6 +32,10 @@
   padding: 0;
 }
 
+#signup-form {
+  background-color: white;
+}
+
 /* CSS Starter er tilføjet */
 /* Generelle styles */
 input {
@@ -51,6 +56,10 @@ button {
 
 .error-message {
   color: darkred;
+}
+
+.output {
+  background-color: #d4e8ff;
 }
 
 /* Form layout */

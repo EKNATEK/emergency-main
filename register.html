@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -12,18 +12,19 @@
     <link rel="stylesheet" href="css/burger.css" />
     <link rel="stylesheet" href="css/cards.css" />
     <link rel="stylesheet" href="css/forms.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
+    <link rel="stylesheet" href="css/darkmode.css" />
+    <link rel="icon" type="image/svg" href="img/fav.svg" />
+    <title>MYSTISK BAMSEVIRUS</title>
   </head>
-  <body id="register">
+  <body class="light" class="dark" id="register">
     <header>
       <nav>
         <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
+          <a href="index.html">BREAKING NEWS</a>
         </div>
         <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
+          <li><a class="menuItem" href="instruction.html">Symptomer</a></li>
+          <li><a class="menuItem" href="register.html">Er din bamse inficeret af virussen?</a></li>
         </ul>
         <button class="burger">
           <span class="line"></span>
@@ -97,6 +98,7 @@
           <button>Godkend</button>
         </form>
       </section>
+
       <section class="output">
         <h2>Du har indtaset følgende oplysninger</h2>
 
@@ -108,16 +110,9 @@
           <p>Accepter vilkår: <span id="terms_output"></span></p>
         </div>
       </section>
-
-      <section id="form-summary">
-        <h2>Summary</h2>
-        <article>
-          <p class="placeholder">Opsummering</p>
-        </article>
-      </section>
     </main>
     <footer>
-      <nav class="some">
+      <!-- <nav class="some">
         <ul>
           <li><a href="">link</a></li>
           <li><a href="">link</a></li>
@@ -140,10 +135,11 @@
           <li><a href="">link</a></li>
           <li><a href="">link</a></li>
         </ul>
-      </nav>
+      </nav> -->
     </footer>
     <script src="js/burger.js"></script>
     <script src="js/register.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/darkmode.js"></script>
   </body>
 </html>
